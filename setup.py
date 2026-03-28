@@ -10,7 +10,7 @@ setup(
     long_description=long_description,
     long_description_content_type="text/markdown",
     author="Shan Venkat",
-    url="https://github.com/ShanVenkat44/email-verifier-free",
+    url="https://github.com/shanvel-katesh/email-verifier-free",
     packages=find_packages(),
     python_requires=">=3.8",
     install_requires=[
@@ -31,7 +31,7 @@ setup(
     ],
     keywords="email verification smtp verifier deliverability",
     project_urls={
-        "Bug Reports": "https://github.com/ShanVenkat44/email-verifier-free/issues",
-        "Source": "https://github.com/ShanVenkat44/email-verifier-free",
+        "Bug Reports": "https://github.com/shanvel-katesh/email-verifier-free/issues",
+        "Source": "https://github.com/shanvel-katesh/email-verifier-free",
     },
 )

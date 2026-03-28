@@ -38,7 +38,7 @@ pip install email-verifier-free
 Or from source:
 
 ```bash
-git clone https://github.com/ShanVenkat44/email-verifier-free.git
+git clone https://github.com/shanvel-katesh/email-verifier-free.git
 cd email-verifier-free
 pip install -e .
 ```
